@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blurt</title>
+<meta name="description" content="A logo sharpens block by block. Name it early for more points.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4'%3E%3Cpath fill='%23fff' d='M0 0h4v4H0z'/%3E%3Cpath fill='%23e5322d' d='M0 0h2v1H0zM0 1h1v3H0z'/%3E%3Cpath fill='%232a5bd7' d='M2 1h1v1H2zM3 2h1v1H3z'/%3E%3Cpath fill='%23f4b400' d='M1 3h2v1H1zM1 2h2v1H1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="flood" aria-hidden="true"></canvas>
+
+<header>
+  <button id="quit" class="text" hidden>Leave game</button>
+  <button id="sound" class="text" aria-pressed="true">Sound on</button>
+</header>
+
+<main id="home">
+  <div class="pitch">
+    <h1><span class="sr">Blurt</span><canvas id="title" aria-hidden="true"></canvas></h1>
+    <p class="lead">A logo sharpens block by block. Name it while it’s still a mess and you score more.</p>
+    <button id="playDaily" class="big"></button>
+    <p id="dailyNote" class="note"></p>
+    <button id="goPractice" class="big quiet">Practice</button>
+    <p class="note">Easy, medium, niche or aviation. Play as much as you like.</p>
+  </div>
+  <figure class="demo" aria-hidden="true">
+    <canvas id="demo" class="tile" width="768" height="768"></canvas>
+    <figcaption><span id="demoName"></span><span id="demoPoints"></span></figcaption>
+  </figure>
+</main>
+
+<main id="practice" hidden>
+  <h2 id="practiceTitle" tabindex="-1">Pick a mode</h2>
+  <div id="modes"></div>
+  <fieldset id="packs">
+    <legend>Or stick to one topic</legend>
+  </fieldset>
+</main>
+
+<main id="game" hidden>
+  <canvas id="tile" class="tile" width="768" height="768" role="img" aria-label="Pixelated logo"></canvas>
+  <section class="side">
+    <div class="status">
+      <ol id="pips" aria-label="Rounds"></ol>
+      <p><span id="roundNo"></span><span id="total"></span></p>
+    </div>
+
+    <form id="ask" autocomplete="off">
+      <p class="worth"><strong id="worth">1000</strong> <span>points if you get it now</span></p>
+      <div id="steps" aria-hidden="true"></div>
+      <label for="guess">Which logo is it?</label>
+      <div class="row">
+        <input id="guess" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="40">
+        <button class="go">Guess</button>
+      </div>
+      <p id="say" role="status"></p>
+      <div class="row extras">
+        <button type="button" id="hint" class="text">Hint, −150 points</button>
+        <button type="button" id="pass" class="text">Give up</button>
+      </div>
+    </form>
+
+    <div id="told" hidden>
+      <p id="verdict"></p>
+      <h2 id="answer" tabindex="-1"></h2>
+      <p id="detail"></p>
+      <button id="next" class="big"></button>
+    </div>
+  </section>
+</main>
+
+<main id="end" hidden>
+  <div class="sum">
+    <p id="endTitle"></p>
+    <h2 id="endScore" tabindex="-1"></h2>
+    <p id="endNote"></p>
+    <div class="row">
+      <button id="again" class="big"></button>
+      <button id="share" class="big quiet">Copy result</button>
+    </div>
+    <p id="endStatus" class="note" role="status"></p>
+  </div>
+  <div>
+    <p class="note">Each logo as it looked when you got it. Hover or tap to sharpen.</p>
+    <ol id="wall"></ol>
+  </div>
+</main>
+
+<footer><p>A fan-made quiz. All logos are trademarks of their owners, who have nothing to do with this game.</p></footer>
+
+<script src="js/logos.js"></script>
+<script src="js/core.js"></script>
+<script src="js/pixel.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

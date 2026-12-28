@@ -1,0 +1,317 @@
+# name | other accepted answers | source:icon | level (1 easy, 2 medium, 3 hard) | category | fg | bg
+# c: = full colour (SVG Logos), s: = one colour (Simple Icons). fg/bg optional; fg may be a gradient: A>B>C.
+McDonald's | mcd, maccas, mcdonald | s:mcdonalds | 1 | Food & drink | FFC72C | DA291C
+Burger King | bk | s:burgerking | 1 | Food & drink | D62300 | F5EBDC
+KFC | kentucky fried chicken | s:kfc | 1 | Food & drink |  |
+Starbucks | starbucks coffee | s:starbucks | 1 | Food & drink | 00704A |
+Taco Bell |  | s:tacobell | 2 | Food & drink |  |
+Coca-Cola | coke, cocacola | s:cocacola | 1 | Food & drink | FFFFFF | E61A27
+Pepsi | pepsi cola | s:pepsi | 1 | Food & drink | 1F4FA3 |
+Red Bull |  | s:redbull | 1 | Food & drink |  |
+Monster Energy | monster | s:monster | 2 | Food & drink | 95D600 | 101010
+Chupa Chups |  | s:chupachups | 3 | Food & drink |  |
+Nike |  | s:nike | 1 | Fashion & sport |  |
+Adidas |  | s:adidas | 1 | Fashion & sport |  |
+Puma |  | s:puma | 1 | Fashion & sport |  |
+Under Armour |  | s:underarmour | 2 | Fashion & sport |  |
+New Balance | nb | s:newbalance | 2 | Fashion & sport |  |
+Reebok |  | s:reebok | 3 | Fashion & sport |  |
+Jordan | air jordan, jumpman | s:jordan | 1 | Fashion & sport |  |
+The North Face | north face, tnf | s:thenorthface | 2 | Fashion & sport | FFFFFF | D9001B
+Zara |  | s:zara | 1 | Fashion & sport |  |
+Uniqlo |  | s:uniqlo | 2 | Fashion & sport |  |
+NBA | national basketball association | s:nba | 1 | Fashion & sport |  |
+MLB | major league baseball | s:mlb | 3 | Fashion & sport |  |
+Premier League | epl | s:premierleague | 2 | Fashion & sport |  |
+Formula 1 | f1, formula one | s:f1 | 1 | Fashion & sport |  |
+WWE | world wrestling entertainment | s:wwe | 2 | Fashion & sport |  |
+Strava |  | s:strava | 2 | Fashion & sport | FFFFFF | FC4C02
+BMW |  | s:bmw | 1 | Cars |  |
+Audi |  | s:audi | 1 | Cars | 101010 |
+Mercedes-Benz | mercedes, benz | s:mercedes | 1 | Cars | 242424 |
+Toyota |  | s:toyota | 1 | Cars |  |
+Honda |  | s:honda | 1 | Cars |  |
+Ford |  | s:ford | 1 | Cars |  |
+Volkswagen | vw | s:volkswagen | 1 | Cars |  |
+Tesla |  | s:tesla | 1 | Cars |  |
+Ferrari |  | s:ferrari | 1 | Cars | 1A1A1A | FFF200
+Porsche |  | s:porsche | 1 | Cars |  |
+Lamborghini | lambo | s:lamborghini | 1 | Cars | D4AF37 | 141414
+Hyundai |  | s:hyundai | 1 | Cars |  |
+Kia |  | s:kia | 2 | Cars |  |
+Mazda |  | s:mazda | 2 | Cars |  |
+Nissan |  | s:nissan | 2 | Cars |  |
+Chevrolet | chevy | s:chevrolet | 2 | Cars |  |
+Volvo |  | s:volvo | 2 | Cars |  |
+Peugeot |  | s:peugeot | 2 | Cars |  |
+Renault |  | s:renault | 2 | Cars |  |
+Citroën | citroen | s:citroen | 3 | Cars | DA291C |
+Fiat |  | s:fiat | 2 | Cars |  |
+Opel | vauxhall | s:opel | 3 | Cars | 101010 | F7E600
+Škoda | skoda | s:skoda | 3 | Cars |  |
+SEAT |  | s:seat | 3 | Cars |  |
+Subaru |  | s:subaru | 2 | Cars |  |
+Suzuki |  | s:suzuki | 2 | Cars |  |
+Mitsubishi |  | s:mitsubishi | 2 | Cars |  |
+Jeep |  | s:jeep | 2 | Cars |  |
+MINI | mini cooper | s:mini | 3 | Cars |  |
+Bugatti |  | s:bugatti | 3 | Cars |  |
+Maserati |  | s:maserati | 3 | Cars |  |
+Aston Martin |  | s:astonmartin | 3 | Cars |  |
+Bentley |  | s:bentley | 3 | Cars |  |
+Rolls-Royce | rolls royce | s:rollsroyce | 3 | Cars |  |
+Infiniti |  | s:infiniti | 3 | Cars |  |
+Acura |  | s:acura | 3 | Cars |  |
+Dacia |  | s:dacia | 3 | Cars |  |
+Ducati |  | s:ducati | 3 | Cars |  |
+KTM |  | s:ktm | 3 | Cars |  |
+PlayStation | sony playstation, ps, ps5 | s:playstation | 1 | Games |  |
+Xbox | microsoft xbox | s:xbox | 1 | Games | 107C10 |
+Nintendo Switch | switch, nintendo | s:nintendoswitch | 1 | Games | FFFFFF | E60012
+Steam | valve | s:steam | 1 | Games |  |
+Epic Games | epic | s:epicgames | 2 | Games |  |
+Ubisoft |  | s:ubisoft | 2 | Games |  |
+Electronic Arts | ea, ea games, ea sports | s:ea | 2 | Games |  |
+Rockstar Games | rockstar | s:rockstargames | 2 | Games |  |
+Roblox |  | s:roblox | 1 | Games |  |
+Valorant |  | s:valorant | 2 | Games |  |
+League of Legends | lol, league | s:leagueoflegends | 3 | Games |  |
+Riot Games | riot | s:riotgames | 3 | Games |  |
+Fortnite |  | s:fortnite | 1 | Games |  |
+Atari |  | s:atari | 2 | Games |  |
+Sega |  | s:sega | 2 | Games |  |
+Pokémon | pokemon | s:pokemon | 1 | Games | FFCB05 | 2A75BB
+Unity |  | c:unity | 3 | Games |  |
+Unreal Engine | unreal, ue5 | s:unrealengine | 3 | Games |  |
+Apple |  | c:apple | 1 | Tech |  |
+Android |  | c:android-icon | 1 | Tech |  |
+Google |  | c:google-icon | 1 | Tech |  |
+Google Chrome | chrome | c:chrome | 1 | Tech |  |
+Google Drive | drive, gdrive | c:google-drive | 1 | Tech |  |
+Google Maps | maps | c:google-maps | 1 | Tech |  |
+Google Photos | photos | c:google-photos | 1 | Tech |  |
+Gmail | google mail, google gmail | c:google-gmail | 1 | Tech |  |
+Google Play | play store, google play store | c:google-play-icon | 1 | Tech |  |
+Microsoft |  | c:microsoft-icon | 1 | Tech |  |
+Microsoft Windows | windows, windows 11 | c:microsoft-windows-icon | 1 | Tech |  |
+Microsoft Edge | edge | c:microsoft-edge | 2 | Tech |  |
+Microsoft Teams | teams | c:microsoft-teams | 2 | Tech |  |
+Firefox | mozilla firefox, mozilla | c:firefox | 1 | Tech |  |
+Safari | apple safari | c:safari | 1 | Tech |  |
+Opera |  | c:opera | 2 | Tech |  |
+Brave |  | c:brave | 2 | Tech |  |
+DuckDuckGo | ddg | c:duckduckgo | 2 | Tech |  |
+Internet Explorer | ie | c:internetexplorer | 1 | Tech |  |
+Samsung |  | s:samsung | 1 | Tech |  |
+Sony |  | s:sony | 1 | Tech | 000000 |
+LG |  | s:lg | 2 | Tech |  |
+Huawei |  | s:huawei | 2 | Tech |  |
+Xiaomi | mi | s:xiaomi | 2 | Tech |  |
+OnePlus | one plus | s:oneplus | 2 | Tech |  |
+Motorola |  | s:motorola | 2 | Tech |  |
+Dell |  | s:dell | 2 | Tech |  |
+HP | hewlett packard | s:hp | 1 | Tech |  |
+Intel |  | s:intel | 1 | Tech |  |
+AMD |  | s:amd | 2 | Tech |  |
+NVIDIA |  | s:nvidia | 2 | Tech |  |
+Razer |  | s:razer | 3 | Tech | 44D62C | 101010
+Logitech | logi | s:logitech | 3 | Tech | 00B8FC |
+Beats | beats by dre | s:beatsbydre | 2 | Tech |  |
+Sennheiser |  | s:sennheiser | 3 | Tech |  |
+Bluetooth |  | c:bluetooth | 1 | Tech |  |
+Linux | tux | c:linux-tux | 2 | Tech |  |
+Ubuntu |  | c:ubuntu | 3 | Tech |  |
+Raspberry Pi |  | c:raspberry-pi | 3 | Tech |  |
+IBM |  | c:ibm | 2 | Tech |  |
+Meta |  | c:meta-icon | 1 | Tech |  |
+ChatGPT | openai, chat gpt | c:openai-icon | 1 | Tech |  |
+Claude | anthropic, claude ai | c:claude-icon | 2 | Tech |  |
+GitHub |  | s:github | 2 | Tech |  |
+GitLab |  | c:gitlab-icon | 3 | Tech |  |
+Python |  | c:python | 2 | Tech |  |
+Java |  | c:java | 2 | Tech |  |
+React | reactjs | c:react | 3 | Tech |  |
+Docker |  | c:docker-icon | 3 | Tech |  |
+Stack Overflow |  | c:stackoverflow-icon | 3 | Tech |  |
+WordPress |  | c:wordpress-icon | 2 | Tech |  |
+Visual Studio Code | vscode, vs code | c:visual-studio-code | 3 | Tech |  |
+Blender |  | c:blender | 3 | Tech |  |
+Slack |  | c:slack-icon | 2 | Apps |  |
+Zoom |  | c:zoom-icon | 1 | Apps |  |
+Dropbox |  | c:dropbox | 2 | Apps |  |
+Notion |  | c:notion-icon | 2 | Apps |  |
+Trello |  | c:trello | 3 | Apps |  |
+Figma |  | c:figma | 2 | Apps |  |
+Evernote |  | s:evernote | 2 | Apps |  |
+Photoshop | adobe photoshop, ps | c:adobe-photoshop | 1 | Apps |  |
+Adobe |  | c:adobe-icon | 2 | Apps |  |
+VLC | vlc media player | s:vlcmediaplayer | 2 | Apps |  |
+Duolingo |  | s:duolingo | 1 | Apps |  |
+Tinder |  | s:tinder | 1 | Apps |  |
+YouTube |  | c:youtube-icon | 1 | Social & media |  |
+Instagram | insta, ig | s:instagram | 1 | Social & media | FEDA75>FA7E1E>D62976>962FBF>4F5BD5 |
+Facebook | fb | c:facebook | 1 | Social & media |  |
+WhatsApp |  | c:whatsapp-icon | 1 | Social & media |  |
+Messenger | facebook messenger | c:messenger | 1 | Social & media |  |
+Snapchat | snap | s:snapchat | 1 | Social & media | FFFFFF | FFFC00
+TikTok | tik tok | c:tiktok-icon | 1 | Social & media |  |
+X | twitter, x twitter | c:x | 1 | Social & media |  |
+Twitter | x | c:twitter | 1 | Social & media |  |
+Telegram |  | c:telegram | 1 | Social & media |  |
+Signal |  | c:signal | 3 | Social & media |  |
+Discord |  | c:discord-icon | 1 | Social & media |  |
+Reddit |  | c:reddit-icon | 1 | Social & media |  |
+Pinterest |  | c:pinterest | 1 | Social & media |  |
+LinkedIn |  | c:linkedin-icon | 1 | Social & media |  |
+Threads |  | c:threads-icon | 2 | Social & media |  |
+Bluesky | blue sky | c:bluesky | 2 | Social & media |  |
+Mastodon |  | c:mastodon-icon | 3 | Social & media |  |
+Tumblr |  | c:tumblr-icon | 2 | Social & media |  |
+Medium |  | c:medium-icon | 3 | Social & media |  |
+Quora |  | s:quora | 3 | Social & media |  |
+Skype |  | c:skype | 1 | Social & media |  |
+Spotify |  | c:spotify-icon | 1 | Social & media |  |
+SoundCloud |  | c:soundcloud | 2 | Social & media |  |
+Shazam |  | s:shazam | 2 | Social & media |  |
+Tidal |  | c:tidal-icon | 3 | Social & media |  |
+Netflix |  | c:netflix-icon | 1 | Social & media |  |
+HBO |  | s:hbo | 1 | Social & media |  |
+Paramount+ | paramount, paramount plus | s:paramountplus | 2 | Social & media |  |
+Crunchyroll |  | s:crunchyroll | 2 | Social & media |  |
+Twitch |  | c:twitch | 1 | Social & media |  |
+Warner Bros. | warner brothers, warner bros, wb | s:warnerbros | 1 | Social & media | 004DB4 |
+Wikipedia | wiki | s:wikipedia | 1 | Social & media |  |
+Vimeo |  | c:vimeo-icon | 3 | Social & media |  |
+Patreon |  | c:patreon | 3 | Social & media |  |
+IMDb |  | s:imdb | 1 | Social & media | 000000 | F5C518
+Rotten Tomatoes |  | s:rottentomatoes | 2 | Social & media |  |
+Airbnb | air bnb | c:airbnb-icon | 1 | Apps |  |
+Uber |  | s:uber | 1 | Apps |  |
+Lyft |  | s:lyft | 2 | Apps |  |
+Tripadvisor | trip advisor | s:tripadvisor | 1 | Apps | 000000 | 34E0A1
+Ryanair |  | s:ryanair | 1 | Aviation | F1C933 | 073590
+Lufthansa |  | s:lufthansa | 2 | Aviation |  |
+Emirates |  | s:emirates | 1 | Aviation |  |
+American Airlines |  | s:americanairlines | 2 | Aviation |  |
+Delta | delta air lines, delta airlines | s:delta | 1 | Aviation |  |
+Turkish Airlines |  | s:turkishairlines | 2 | Aviation |  |
+Wizz Air | wizzair | s:wizzair | 2 | Aviation |  |
+NASA |  | s:nasa | 1 | Aviation |  |
+Boeing |  | s:boeing | 1 | Aviation |  |
+Shell |  | s:shell | 1 | Money & shops | DD1D21 | FBCE07
+Mastercard | master card | c:mastercard | 1 | Money & shops |  |
+Visa |  | c:visa | 1 | Money & shops |  |
+American Express | amex | c:amex | 1 | Money & shops |  |
+PayPal |  | c:paypal | 1 | Money & shops |  |
+Apple Pay |  | c:apple-pay | 1 | Money & shops |  |
+Bitcoin | btc | c:bitcoin | 1 | Money & shops |  |
+Ethereum | eth | c:ethereum | 2 | Money & shops |  |
+Revolut |  | s:revolut | 3 | Money & shops |  |
+Klarna |  | s:klarna | 3 | Money & shops | 0B051D | FFA8CD
+IKEA |  | s:ikea | 1 | Money & shops | FFDB00 | 0058A3
+Target |  | s:target | 1 | Money & shops |  |
+Walmart |  | s:walmart | 1 | Money & shops | 0053E2 |
+Aldi | aldi sud, aldi nord | s:aldisud | 2 | Money & shops |  |
+Lidl |  | s:lidl | 1 | Money & shops | 0050AA | FFF000
+Carrefour |  | s:carrefour | 3 | Money & shops |  |
+eBay |  | s:ebay | 1 | Money & shops |  |
+Etsy |  | s:etsy | 2 | Money & shops |  |
+Shopify |  | s:shopify | 2 | Money & shops |  |
+FedEx |  | s:fedex | 1 | Money & shops |  |
+UPS |  | s:ups | 1 | Money & shops | FFB500 | 351C15
+DHL |  | s:dhl | 1 | Money & shops | D40511 | FFCC00
+DoorDash | door dash | s:doordash | 2 | Food & drink |  |
+Deliveroo |  | s:deliveroo | 3 | Food & drink | FFFFFF | 00CCBC
+Vodafone |  | s:vodafone | 2 | Tech |  |
+Airbus |  | s:airbus | 1 | Aviation |  |
+SpaceX | space x | s:spacex | 1 | Aviation |  |
+British Airways | ba | s:britishairways | 1 | Aviation |  |
+Air France |  | s:airfrance | 2 | Aviation |  |
+KLM | klm royal dutch airlines | s:klm | 2 | Aviation |  |
+easyJet | easy jet | s:easyjet | 1 | Aviation | FFFFFF | FF6600
+Qatar Airways |  | s:qatarairways | 1 | Aviation |  |
+Qantas |  | s:qantas | 2 | Aviation |  |
+Etihad Airways |  | s:etihadairways | 2 | Aviation |  |
+Singapore Airlines | sia | s:singaporeairlines | 2 | Aviation |  |
+United Airlines |  | s:unitedairlines | 1 | Aviation |  |
+Southwest Airlines |  | s:southwestairlines | 2 | Aviation |  |
+JetBlue | jet blue, jetblue airways | s:jetblue | 2 | Aviation |  |
+Air Canada |  | s:aircanada | 2 | Aviation |  |
+Virgin Atlantic | virgin | s:virginatlantic | 2 | Aviation |  |
+Norwegian | norwegian air shuttle, norwegian air | s:norwegian | 2 | Aviation |  |
+LOT Polish Airlines | lot | s:lotpolishairlines | 2 | Aviation |  |
+Iberia | iberia airlines | s:iberia | 2 | Aviation |  |
+Air India |  | s:airindia | 2 | Aviation |  |
+IndiGo | indigo airlines | s:indigo | 3 | Aviation |  |
+Japan Airlines | jal | s:japanairlines | 2 | Aviation |  |
+ANA | all nippon airways, all nippon | s:ana | 3 | Aviation |  |
+Air China |  | s:airchina | 3 | Aviation |  |
+China Eastern Airlines |  | s:chinaeasternairlines | 3 | Aviation |  |
+China Southern Airlines |  | s:chinasouthernairlines | 3 | Aviation |  |
+AirAsia | air asia | s:airasia | 2 | Aviation |  |
+Aeroflot |  | s:aeroflot | 3 | Aviation |  |
+Aeroméxico | aeromexico | s:aeromexico | 3 | Aviation |  |
+Avianca |  | s:avianca | 3 | Aviation |  |
+Copa Airlines |  | s:copaairlines | 3 | Aviation |  |
+Ethiopian Airlines |  | s:ethiopianairlines | 3 | Aviation |  |
+Pegasus Airlines |  | s:pegasusairlines | 3 | Aviation |  |
+S7 Airlines |  | s:s7airlines | 3 | Aviation |  |
+Air Serbia |  | s:airserbia | 3 | Aviation |  |
+Air Transat | transat | s:airtransat | 3 | Aviation |  |
+Akasa Air | akasa | s:akasaair | 3 | Aviation |  |
+Lion Air |  | s:lionair | 3 | Aviation |  |
+Silver Airways |  | s:silverairways | 3 | Aviation |  |
+TUI | tui fly, tui airways | s:tui | 2 | Aviation |  |
+Bombardier |  | s:bombardier | 3 | Aviation |  |
+FlightAware | flight aware | s:flightaware | 3 | Aviation |  |
+IATA | international air transport association | s:iata | 3 | Aviation |  |
+DJI |  | s:dji | 2 | Aviation |  |
+Alfa Romeo | alfa | s:alfaromeo | 2 | Cars | 981E32 |
+McLaren |  | s:mclaren | 2 | Cars |  |
+Polestar |  | s:polestar | 3 | Cars |  |
+DAF | daf trucks | s:daf | 3 | Cars |  |
+MAN | man trucks | s:man | 3 | Cars |  |
+Scania |  | s:scania | 3 | Cars |  |
+Iveco |  | s:iveco | 3 | Cars |  |
+Tata | tata motors | s:tata | 3 | Cars |  |
+Koenigsegg |  | s:koenigsegg | 3 | Cars |  |
+Cadillac |  | s:cadillac | 2 | Cars |  |
+Dota 2 | dota | s:dota2 | 2 | Games |  |
+Counter-Strike | counter strike, cs, csgo, cs2, cs go | s:counterstrike | 2 | Games |  |
+Chess.com | chess | s:chessdotcom | 2 | Games |  |
+Lichess |  | s:lichess | 3 | Games |  |
+GOG | gog.com, good old games | s:gogdotcom | 3 | Games |  |
+osu! | osu | s:osu | 3 | Games |  |
+Corsair |  | s:corsair | 3 | Tech |  |
+SteelSeries | steel series | s:steelseries | 3 | Tech |  |
+Sonos |  | s:sonos | 3 | Tech |  |
+Leica |  | s:leica | 3 | Tech |  |
+Nikon | | s:nikon | 2 | Tech | 000000 | FFE100
+Garmin |  | s:garmin | 2 | Tech |  |
+Arduino |  | s:arduino | 3 | Tech |  |
+Debian |  | s:debian | 3 | Tech |  |
+Arch Linux | arch | s:archlinux | 3 | Tech |  |
+Fedora |  | s:fedora | 3 | Tech |  |
+Tor | tor project, tor browser | s:torproject | 3 | Tech |  |
+Vivaldi |  | s:vivaldi | 3 | Tech |  |
+Obsidian |  | s:obsidian | 3 | Apps |  |
+Todoist |  | s:todoist | 3 | Apps |  |
+Inkscape |  | s:inkscape | 3 | Apps |  |
+GIMP |  | s:gimp | 3 | Apps |  |
+Krita |  | s:krita | 3 | Apps |  |
+OBS Studio | obs | s:obsstudio | 3 | Apps |  |
+Plex |  | s:plex | 3 | Apps |  |
+Kodi |  | s:kodi | 3 | Apps |  |
+Trustpilot | trust pilot | s:trustpilot | 2 | Apps |  |
+WeChat | we chat | s:wechat | 2 | Social & media |  |
+Viber |  | s:viber | 2 | Social & media |  |
+LINE |  | s:line | 3 | Social & media |  |
+VK | vkontakte | s:vk | 3 | Social & media |  |
+CNN |  | s:cnn | 1 | Social & media |  |
+BBC |  | s:bbc | 1 | Social & media | 000000 |
+Zalando |  | s:zalando | 2 | Money & shops |  |
+Allegro |  | s:allegro | 3 | Money & shops |  |
+Monzo |  | s:monzo | 3 | Money & shops |  |
+N26 |  | s:n26 | 3 | Money & shops |  |
+Glovo |  | s:glovo | 3 | Food & drink |  |
+foodpanda | food panda | s:foodpanda | 3 | Food & drink |  |
